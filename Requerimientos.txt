@@ -1,0 +1,16 @@
+Negative Test Data Input Request ( each item should be a different .csv file)			
+Scenario	        Description	 							    For test case:	       Name of .csv: negative data generator (ndg)
+1	 ---->	1000 samples(filas), 1 sample has all 0xFFs bytes	                                  TS001	  CORRECTO    	ndg_01.csv
+2	----->	1000 samples(filas), 1 sample has all 0x00s bytes	                                  TS001	  CORRECTO     	ndg_02.csv
+3	----->	100 samples(filas), 2 samples have the exact same byte values	                          TS001	  CORRECTO	ndg_03.csv
+4	----->	100 samples(filas), 4 samples have the exact same byte values	                          TS001	  CORRECTO	ndg_04.csv
+5	----->	99 samples(filas), all random ok	                                                  TS001	  CORRECTO	ndg_05.csv
+6	---->	empty samples(filas) file	                                                          TS001	  CORRECTO	ndg_06.csv
+7	---->	100 samples(filas), not random, clearly show a pattern in the Heatmap.exe                 TS002	  CORRECTO	ndg_07.csv
+8	---->	100 samples(filas), not random, do not show a clear pattern in the Heatmap.e xe	          TS004	  CORRECTO	ndg_08.csv
+9	----->	5 PinnedTimestamps, 5 sets, not random, clearly show a pattern on timestamp 2 and 4       TS003	  CORRECTO	ndg_09.csv
+10	----->	More ideas….? Escenario extra propuesto (patrón alternante 00/FF por fila).                       CORRECTO	ndg_10.csv
+
+
+
+

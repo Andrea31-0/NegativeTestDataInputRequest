@@ -1,0 +1,26 @@
+
+1) ndg_08.csv no es random, pero se ve claramente en el heatmap, hay que buscar que no sea tan evidente en el heatmap que los datos no son random
+-------------------------------------------------------------------------------------------
+ERRORES ACTUALES: 
+ajusté la generación de ndg_08 para que siga siendo determinística (no random real), pero sin el patrón diagonal tan obvio en el heatmap.
+
+Cambios aplicados:
+
+Reemplacé la fórmula lineal de ndg_08 por una mezcla determinística tipo hash en NDG.pyw:418.
+Agregué una regla fija en el último byte de cada fila (depende del XOR de la fila), para mantener estructura no-random sin patrón visual evidente en el heatmap 
+
+
+
+------------------------------------------------------------------------------------------------------------------
+2) ndg_09.csv no esta en el formato que tenemos para los timedsamples, porfa acomodalo como el ejemplo que te mande para este formato, es con el que creas las graficas de lineas
+------------------------------------------------------------------------------------------------------------------
+
+Qué cambié:
+
+Timestamp 2 (t2): ahora usa una rampa muy clara 00, 08, 10, ... con leve offset por set.
+Timestamp 4 (t4): ahora usa una onda cuadrada fuerte (valores altos/bajos alternados por bloques), también con variación por set.
+Se mantiene el formato correcto que ya habías pedido: 5 pinned timestamps x 5 sets, con separadores vacíos entre bloques.
+
+
+
+
